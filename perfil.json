@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "login": "papelito69",
+  "name": "Cristian (prueba EMSP)",
+  "bio": "Probando Amigos de EMSP",
+  "accent": "#b8f675",
+  "avatar": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAh0lEQVR4AeyUsQnAMAwEhTfKGpkhq6RKmX2yRrZJm6BOuPAhVBjCGx5s9MjPGbmd2/POVLPJSwFEQAREQASQwHXvFkU/d/T6nvwYgBpU6wqABNblsChCHr2+Jz8GoAbVugKkCfhsj5R9knSA7AXkV4A0AZ/tkQh5X08H6BtUzwogAv8nQFPyAQAA//9b/BbSAAAABklEQVQDANDri8EBlV4QAAAAAElFTkSuQmCC",
+  "status": {
+    "online": true,
+    "playing": null,
+    "minecraft": null,
+    "loader": null,
+    "join": null,
+    "server": null
+  },
+  "friends": [],
+  "stats": {
+    "hours": 3.2,
+    "streak": 3,
+    "favorite": "Prueba Queda"
+  },
+  "updated": 1797561836
+}
