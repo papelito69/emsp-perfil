@@ -1,21 +1,23 @@
 {
   "v": 1,
   "login": "papelito69",
-  "name": "Cristian (prueba EMSP)",
-  "bio": "Probando Amigos de EMSP",
-  "accent": "#b8f675",
+  "name": "CristianHN030",
+  "bio": "",
+  "accent": null,
   "avatar": null,
   "status": {
-    "online": false,
+    "online": true,
     "playing": null,
     "minecraft": null,
     "loader": null,
     "join": null,
     "server": null
   },
-  "friends": [
-    "papelito69"
-  ],
-  "stats": null,
-  "updated": 1797562065
+  "friends": [],
+  "stats": {
+    "hours": 0.0,
+    "streak": 0,
+    "favorite": null
+  },
+  "updated": 1797563052
 }
