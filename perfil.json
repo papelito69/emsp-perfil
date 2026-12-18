@@ -13,11 +13,13 @@
     "join": null,
     "server": null
   },
-  "friends": [],
+  "friends": [
+    "Posho07208"
+  ],
   "stats": {
     "hours": 0.0,
     "streak": 0,
     "favorite": null
   },
-  "updated": 1797563052
+  "updated": 1797563227
 }
