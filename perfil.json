@@ -6,10 +6,10 @@
   "accent": "#b8f675",
   "avatar": null,
   "status": {
-    "online": false,
-    "playing": null,
-    "minecraft": null,
-    "loader": null,
+    "online": true,
+    "playing": "Prueba Queda",
+    "minecraft": "1.21.1",
+    "loader": "vanilla",
     "join": null,
     "server": null
   },
@@ -21,5 +21,5 @@
     "streak": 3,
     "favorite": "Prueba Queda"
   },
-  "updated": 1797562032
+  "updated": 1797562040
 }
