@@ -4,7 +4,7 @@
   "name": "Cristian (prueba EMSP)",
   "bio": "Probando Amigos de EMSP",
   "accent": "#b8f675",
-  "avatar": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAh0lEQVR4AeyUsQnAMAwEhTfKGpkhq6RKmX2yRrZJm6BOuPAhVBjCGx5s9MjPGbmd2/POVLPJSwFEQAREQASQwHXvFkU/d/T6nvwYgBpU6wqABNblsChCHr2+Jz8GoAbVugKkCfhsj5R9knSA7AXkV4A0AZ/tkQh5X08H6BtUzwogAv8nQFPyAQAA//9b/BbSAAAABklEQVQDANDri8EBlV4QAAAAAElFTkSuQmCC",
+  "avatar": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAM0lEQVR4AezXMQ0AAAgDQYJ/0UhgarpcFTS3/U55DhAgQIAAAQIECBAgQIAAAQJxga/+DwAA//+qNO7JAAAABklEQVQDACReAEH+yyG7AAAAAElFTkSuQmCC",
   "status": {
     "online": true,
     "playing": null,
@@ -13,11 +13,13 @@
     "join": null,
     "server": null
   },
-  "friends": [],
+  "friends": [
+    "papelito69"
+  ],
   "stats": {
     "hours": 3.2,
     "streak": 3,
     "favorite": "Prueba Queda"
   },
-  "updated": 1797561836
+  "updated": 1797561914
 }
