@@ -4,12 +4,12 @@
   "name": "Cristian (prueba EMSP)",
   "bio": "Probando Amigos de EMSP",
   "accent": "#b8f675",
-  "avatar": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAM0lEQVR4AezXMQ0AAAgDQYJ/0UhgarpcFTS3/U55DhAgQIAAAQIECBAgQIAAAQJxga/+DwAA//+qNO7JAAAABklEQVQDACReAEH+yyG7AAAAAElFTkSuQmCC",
+  "avatar": null,
   "status": {
     "online": true,
-    "playing": null,
-    "minecraft": null,
-    "loader": null,
+    "playing": "Prueba Queda",
+    "minecraft": "1.21.1",
+    "loader": "vanilla",
     "join": null,
     "server": null
   },
@@ -21,5 +21,5 @@
     "streak": 3,
     "favorite": "Prueba Queda"
   },
-  "updated": 1797561914
+  "updated": 1797561995
 }
