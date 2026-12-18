@@ -6,10 +6,10 @@
   "accent": "#b8f675",
   "avatar": null,
   "status": {
-    "online": true,
-    "playing": "Prueba Queda",
-    "minecraft": "1.21.1",
-    "loader": "vanilla",
+    "online": false,
+    "playing": null,
+    "minecraft": null,
+    "loader": null,
     "join": null,
     "server": null
   },
@@ -17,5 +17,5 @@
     "papelito69"
   ],
   "stats": null,
-  "updated": 1797562044
+  "updated": 1797562065
 }
