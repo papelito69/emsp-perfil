@@ -3,7 +3,7 @@
   "login": "papelito69",
   "name": "CristianHN030",
   "bio": "",
-  "accent": null,
+  "accent": "#5ab0ff",
   "avatar": null,
   "status": {
     "online": true,
@@ -19,7 +19,7 @@
   "stats": {
     "hours": 0.0,
     "streak": 0,
-    "favorite": null
+    "favorite": "COBBLEVERSE 1.8.1"
   },
-  "updated": 1797565058
+  "updated": 1797733347
 }
