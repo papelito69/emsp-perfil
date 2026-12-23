@@ -7,9 +7,9 @@
   "avatar": null,
   "status": {
     "online": true,
-    "playing": "Cobblemon Definitive",
-    "minecraft": "1.21.1",
-    "loader": "fabric",
+    "playing": null,
+    "minecraft": null,
+    "loader": null,
     "join": null,
     "server": null
   },
@@ -17,9 +17,9 @@
     "Posho07208"
   ],
   "stats": {
-    "hours": 4.8,
-    "streak": 1,
+    "hours": 4.9,
+    "streak": 2,
     "favorite": "COBBLEVERSE 1.8.1"
   },
-  "updated": 1798069586
+  "updated": 1798070153
 }
