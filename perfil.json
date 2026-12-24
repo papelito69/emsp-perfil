@@ -7,19 +7,19 @@
   "avatar": null,
   "status": {
     "online": true,
-    "playing": "DecadenciaModPack 6.7.6.7",
-    "minecraft": "1.21.1",
-    "loader": "fabric",
+    "playing": null,
+    "minecraft": null,
+    "loader": null,
     "join": null,
-    "server": "135.148.136.56:25567"
+    "server": null
   },
   "friends": [
     "Posho07208"
   ],
   "stats": {
     "hours": 4.8,
-    "streak": 0,
+    "streak": 1,
     "favorite": "COBBLEVERSE 1.8.1"
   },
-  "updated": 1798133546
+  "updated": 1798133628
 }
