@@ -7,19 +7,19 @@
   "avatar": null,
   "status": {
     "online": true,
-    "playing": "Cobblemon Definitive",
-    "minecraft": "1.21.1",
-    "loader": "fabric",
-    "join": "emsp://join?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpapelito69%2Femsp-instancias%2Fmain%2Fcobblemon-definitive-946bc5.json",
+    "playing": null,
+    "minecraft": null,
+    "loader": null,
+    "join": null,
     "server": null
   },
   "friends": [
     "Posho07208"
   ],
   "stats": {
-    "hours": 10.9,
+    "hours": 11.8,
     "streak": 2,
     "favorite": "COBBLEVERSE 1.8.1"
   },
-  "updated": 1798235853
+  "updated": 1798235913
 }
