@@ -7,19 +7,19 @@
   "avatar": null,
   "status": {
     "online": true,
-    "playing": "Cobblemon EMSP Edition - Lite",
-    "minecraft": "1.21.1",
-    "loader": "fabric",
-    "join": "emsp://join?url=https%3A%2F%2Fraw.githubusercontent.com%2Fpapelito69%2Femsp-instancias%2Fmain%2Fcobblemon-definitive-lite-affd22.json",
-    "server": "209.102.251.77:9080"
+    "playing": null,
+    "minecraft": null,
+    "loader": null,
+    "join": null,
+    "server": null
   },
   "friends": [
     "Posho07208"
   ],
   "stats": {
-    "hours": 53.0,
-    "streak": 1,
+    "hours": 53.1,
+    "streak": 2,
     "favorite": "COBBLEVERSE 1.8.1"
   },
-  "updated": 1798659639
+  "updated": 1798659951
 }
